@@ -1,13 +1,13 @@
 {
-  "name": "universe-cr",
+  "name": "universe-code-review",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "slidev slides.md --port 3030",
-    "build": "slidev build slides.md --base /universe-cr/",
-    "export:pdf": "slidev export slides.md --output dist/universe-cr.pdf",
-    "export:pptx": "slidev export slides.md --format pptx-editable --with-clicks --output dist/universe-cr.pptx",
-    "preview": "vite preview --base /universe-cr/ --open /universe-cr/",
+    "build": "slidev build slides.md --base /universe-code-review/",
+    "export:pdf": "slidev export slides.md --output dist/universe-code-review.pdf",
+    "export:pptx": "slidev export slides.md --format pptx-editable --with-clicks --output dist/universe-code-review.pptx",
+    "preview": "vite preview --base /universe-code-review/ --open /universe-code-review/",
     "skills:install": "node -e \"require('fs').cpSync('node_modules/@slidev/cli/skills/slidev','.github/skills/slidev',{recursive:true,force:true});console.log('Slidev skill copied to .github/skills/slidev')\""
   },
   "dependencies": {
